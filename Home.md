@@ -1,1 +1,5 @@
-Welcome to the Synxia-Css-Js- wiki!
+Welcome to the Wiki
+
+Here are some rules -
+
+> To lazy to put them now 😁
